@@ -1,0 +1,28 @@
+{
+  "name": "typescript-directory-scanner-1",
+  "version": "1.0.0",
+  "description": "A beginner TypeScript project that scans a folder and displays the file structure in the terminal.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NicoFrezzia/Typescript-Directory-Scanner.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.0"
+  },
+  "bugs": {
+    "url": "https://github.com/NicoFrezzia/Typescript-Directory-Scanner/issues"
+  },
+  "homepage": "https://github.com/NicoFrezzia/Typescript-Directory-Scanner#readme"
+}
